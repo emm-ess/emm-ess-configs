@@ -7,14 +7,11 @@ import baseConfig from '@emm-ess-configs/eslint-config/type-checked'
 export default defineConfig([
     addGitIgnore(import.meta.dirname),
     {
-        ignores: ['**/CHANGELOG.md'],
+        ignores: ['**/CHANGELOG.md', '**/test/fixtures/**'],
     },
     {
         languageOptions: {
             sourceType: 'module',
-            parserOptions: {
-                projectService: true,
-            },
         },
     },
     ...baseConfig,

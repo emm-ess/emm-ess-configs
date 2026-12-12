@@ -1,7 +1,7 @@
 {
     "$schema": "https://json.schemastore.org/tsconfig",
     "extends": [
-        "@tsconfig/node24/tsconfig.json",
+        "@tsconfig/node26/tsconfig.json",
         "@tsconfig/strictest/tsconfig.json"
     ],
     "compilerOptions": {
@@ -9,5 +9,6 @@
         "outDir": "dist/",
         "declaration": true,
         "types": ["node"]
-    }
+    },
+    "include": ["*.ts", "configs/*.ts"]
 }
