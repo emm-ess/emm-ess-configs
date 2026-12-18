@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [0.6.0](https://github.com/emm-ess/emm-ess-configs/compare/%40emm-ess-configs%2Feslint-config-vue%400.5.0...%40emm-ess-configs%2Feslint-config-vue%400.6.0) (2026-12-18)
+
+### Bug Fixes
+
+* run rules only on correct file types ([14614e9](https://github.com/emm-ess/emm-ess-configs/commit/14614e97bb9ddfc8e3bd29390486aeb764f65b0a))
+
+### Features
+
+* update deps & add new plugins ([1cf696a](https://github.com/emm-ess/emm-ess-configs/commit/1cf696a851c707b6961fab9b0a27f88567412515))
+
+
 # [0.5.0](https://github.com/emm-ess/emm-ess-configs/compare/%40emm-ess-configs%2Feslint-config-vue%400.4.0...%40emm-ess-configs%2Feslint-config-vue%400.5.0) (2026-10-17)
 
 * feat!: several small improvements ([220e147](https://github.com/emm-ess/emm-ess-configs/commit/220e147f4cdcc9f9c0030e5b3d569caa67fa46b4))
