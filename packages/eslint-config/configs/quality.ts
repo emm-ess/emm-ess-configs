@@ -1,3 +1,4 @@
+import e18e from '@e18e/eslint-plugin'
 import {defineConfig} from 'eslint/config'
 import {configs as regexConfigs} from 'eslint-plugin-regexp'
 import {configs as sonarjsConfigs} from 'eslint-plugin-sonarjs'
@@ -10,6 +11,8 @@ export default defineConfig(
         name: 'emm-ess-config/quality',
         files: scriptFiles,
         extends: [
+            // only ban-dependencies: the other e18e rules repeat or contradict unicorn
+            e18e.configs.moduleReplacements,
             sonarjsConfigs.recommended,
             unicorn.configs.recommended,
             regexConfigs.recommended,

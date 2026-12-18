@@ -18,7 +18,7 @@ async function rulesFor(file) {
 for (const file of ['README.md', 'package.json', 'tsconfig.json', 'data.json']) {
     test(`no vue rules for ${file}`, async () => {
         const rules = await rulesFor(file)
-        assert.deepEqual(rules.filter((rule) => rule.startsWith('vue/')), [])
+        assert.deepEqual(rules.filter((rule) => rule.startsWith('vue')), [])
     })
 }
 

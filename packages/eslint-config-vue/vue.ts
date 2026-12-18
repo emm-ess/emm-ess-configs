@@ -1,5 +1,6 @@
 import {defineConfig} from 'eslint/config'
 import eslintPluginVue from 'eslint-plugin-vue'
+import pluginVueA11y from 'eslint-plugin-vuejs-accessibility'
 import {parser as tsParser} from 'typescript-eslint'
 
 import {scriptFiles} from '@emm-ess-configs/eslint-config/helper'
@@ -9,6 +10,10 @@ export default defineConfig([
     {
         files: scriptFiles,
         extends: [eslintPluginVue.configs['flat/recommended']],
+    },
+    {
+        files: ['**/*.vue'],
+        extends: [pluginVueA11y.configs['flat/recommended']],
     },
     {
         files: ['**/*.vue'],
